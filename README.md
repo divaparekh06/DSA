@@ -44,6 +44,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0435-non-overlapping-intervals](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 ## Manacher
@@ -124,6 +125,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0002-add-two-numbers) |
+| [0070-climbing-stairs](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 ## Counting Sort
@@ -164,5 +166,6 @@
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
