@@ -17,6 +17,7 @@
 | [0020-valid-parentheses](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0392-is-subsequence) |
 | [0657-robot-return-to-origin](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0709-to-lower-case) |
 | [1108-defanging-an-ip-address](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/1108-defanging-an-ip-address) |
@@ -36,6 +37,7 @@
 | [0189-rotate-array](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [1768-merge-strings-alternately](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/1768-merge-strings-alternately) |
@@ -46,6 +48,7 @@
 | [0053-maximum-subarray](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0198-house-robber) |
+| [0392-is-subsequence](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0392-is-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/divaparekh06/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 ## Manacher
